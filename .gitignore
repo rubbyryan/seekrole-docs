@@ -1,0 +1,12 @@
+*.tmp
+*.log
+.DS_Store
+*.bak
+*.swp
+*.sublime-workspace
+*.zip
+*.tar.gz
+*.pdf
+output/
+build/
+
